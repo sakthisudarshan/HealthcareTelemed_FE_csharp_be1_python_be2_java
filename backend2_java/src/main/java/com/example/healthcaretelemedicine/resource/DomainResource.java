@@ -1,0 +1,4 @@
+package com.example.healthcaretelemedicine.resource;
+import jakarta.ws.rs.*;
+@Path("/api/backend2")
+public class DomainResource { @GET public String get() { return "Java 21 HealthcareTelemedicine backend2"; } }

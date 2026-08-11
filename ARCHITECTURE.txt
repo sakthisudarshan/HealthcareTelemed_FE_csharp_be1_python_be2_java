@@ -1,0 +1,2 @@
+Real-World Domain Architecture (Healthcare Telemedicine & Medical Image AI Diagnostics Portal):
+  backend1_python + backend2_java -> frontend_csharp
